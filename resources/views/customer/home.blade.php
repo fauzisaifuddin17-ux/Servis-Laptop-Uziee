@@ -7,8 +7,8 @@
 <header class="bg-dark py-5">
     <div class="container px-4 px-lg-5 my-4">
         <div class="text-center text-white">
-            <h1 class="display-5 fw-bolder">Servis Laptop &amp; Toko Sparepart</h1>
-            <p class="lead fw-normal text-white-50 mb-4">Perbaikan laptop profesional &amp; penyedia sparepart bergaransi</p>
+            <h1 class="display-5 fw-bolder">Servis Laptop & Toko Sparepart</h1>
+            <p class="lead fw-normal text-white-50 mb-4">Perbaikan laptop profesional dan penyedia sparepart serta aksesoris bergaransi</p>
             <a href="{{ route('katalog') }}" class="btn btn-outline-light">Cari Sparepart</a>
         </div>
     </div>

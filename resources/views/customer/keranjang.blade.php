@@ -5,12 +5,12 @@
 @section('content')
 <section class="py-5">
     <div class="container px-4 px-lg-5">
-        <h3 class="fw-bold mb-4">Keranjang Belanja</h3>
+        <h3 class="fw-bold mb-4">Keranjang Belanja Anda</h3>
 
         <div class="card shadow-sm">
             <div class="card-body p-4">
                 @if(empty($keranjang))
-                    <p class="text-muted mb-3">Keranjang Anda masih kosong.</p>
+                    <p class="text-muted mb-3">Keranjang masih kosong, kuy ah belanja.</p>
                     <a href="{{ route('home') }}" class="btn btn-dark btn-sm">Belanja Sekarang</a>
                 @else
                     <div class="table-responsive">

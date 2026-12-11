@@ -24,8 +24,9 @@
             <table class="table table-bordered table-hover align-middle mb-0">
                 <thead class="table-light">
                     <tr>
-                        <th>No</th>
-                        <th>Pelanggan</th>
+                        <th width="50">Id Servis</th>
+                        <th width="50">Id Pelanggan</th>
+                        <th>Nama Pelanggan</th>
                         <th>Merk Laptop</th>
                         <th>Keluhan</th>
                         <th>Tanggal</th>
@@ -37,7 +38,8 @@
                 <tbody>
                     @forelse($servis as $index => $item)
                     <tr>
-                        <td>{{ $index + 1 }}</td>
+                        <td>#{{ $item->id }}</td>
+                        <td>{{$item->user_id}}</td>
                         <td>{{ $item->user->name ?? '-' }}</td>
                         <td>{{ $item->merk_laptop }}</td>
                         <td style="min-width: 220px; white-space: normal">{{$item->keluhan }}</td>
@@ -55,7 +57,7 @@
                     </tr>
                     @empty
                     <tr>
-                        <td colspan="8" class="text-center text-muted">Belum ada pengajuan servis min</td>
+                        <td colspan="9" class="text-center text-muted">Belum ada pengajuan servis min</td>
                     </tr>
                     @endforelse
                 </tbody>

@@ -22,7 +22,7 @@
             <table class="table table-bordered table-hover align-middle mb-0">
                 <thead class="table-light">
                     <tr>
-                        <th width="50">No</th>
+                        <th width="50">Id Produk</th>
                         <th width="140">Gambar</th>
                         <th>Nama Produk</th>
                         <th>Harga</th>
@@ -34,7 +34,7 @@
                 <tbody>
                     @forelse($produk as $index => $item)
                     <tr>
-                        <td>{{ $index + 1 }}</td>
+                        <td>{{ $item->id}}</td>
                         <td class="text-center">
                             @if($item->gambar)
                                 <img src="{{ asset('storage/' . $item->gambar) }}" alt="{{ $item->nama_produk }}" class="rounded" style="width: 120px; height: 120px; object-fit: cover;">

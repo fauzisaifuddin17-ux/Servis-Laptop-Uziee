@@ -30,7 +30,6 @@
                     <div class="card-body p-4">
                         <div class="text-center">
                             <h5 class="fw-bolder">{{ $item->nama_produk }}</h5>
-                            <p class="small text-muted mb-2">{{ Str::limit($item->deskripsi, 55) }}</p>
                             <p class="fw-bold text-dark mb-1">Rp{{ number_format($item->harga, 0, ',', '.') }}</p>
                             <small class="text-muted">Stok: {{ $item->stok }}</small>
                         </div>

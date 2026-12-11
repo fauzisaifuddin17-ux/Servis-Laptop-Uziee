@@ -24,8 +24,9 @@
             <table class="table table-bordered table-hover align-middle mb-0">
                 <thead class="table-light">
                     <tr>
-                        <th>ID</th>
-                        <th>Pelanggan</th>
+                        <th>Id Penjualan</th>
+                        <th>Id Pelanggan</th>
+                        <th>Nama Pelanggan</th>
                         <th>Tanggal</th>
                         <th>Total Harga</th>
                         <th>Status</th>
@@ -36,6 +37,7 @@
                     @forelse($penjualan as $item)
                     <tr>
                         <td>#{{ $item->id }}</td>
+                        <td>{{$item->user_id}}</td>
                         <td>{{ $item->user->name ?? '-' }}</td>
                         <td>{{ \Carbon\Carbon::parse($item->tanggal_penjualan)->format('d/m/Y H:i') }}</td>
                         <td>Rp{{ number_format($item->total_harga, 0, ',', '.') }}</td>
@@ -50,7 +52,7 @@
                     </tr>
                     @empty
                     <tr>
-                        <td colspan="6" class="text-center text-muted">Belum ada yang beli</td>
+                        <td colspan="7" class="text-center text-muted">Belum ada yang beli</td>
                     </tr>
                     @endforelse
                 </tbody>

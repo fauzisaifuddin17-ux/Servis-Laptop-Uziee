@@ -8,7 +8,8 @@
     <div class="card-body">
         <div class="mb-4 p-3 bg-light rounded border">
             <h6 class="fw-bold mb-2">Detail Pengajuan Servis</h6>
-            <p class="mb-1"><strong>Pelanggan:</strong> {{ $servis->user->name ?? '-' }} ({{ $servis->user->no_hp ?? 'No HP belum diisi' }})</p>
+            <p class="mb-1"><strong>Pelanggan:</strong> {{ $servis->user->name ?? 'pelanggan menghilang dari lane' }} ({{ $servis->user->no_hp ?? 'No HP belum diisi' }})</p>
+            <p class="mb-1"><strong>Id Pelanggan:</strong> {{$servis->user_id}}</p>
             <p class="mb-1"><strong>Merk Laptop:</strong> {{ $servis->merk_laptop }}</p>
             <p class="mb-0"><strong>Keluhan:</strong> {{ $servis->keluhan }}</p>
         </div>

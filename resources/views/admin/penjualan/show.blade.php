@@ -9,6 +9,7 @@
         <div class="row mb-4">
             <div class="col-md-6">
                 <p class="mb-1"><strong>Pelanggan:</strong> {{ $penjualan->user->name ?? '-' }}</p>
+                <p class="mb-1"><strong>Id Pelanggan:</strong>{{$penjualan->user_id}}</p>
                 <p class="mb-1"><strong>No. HP:</strong> {{ $penjualan->user->no_hp ?? '-' }}</p>
                 <p class="mb-0"><strong>Alamat:</strong> {{ $penjualan->user->alamat ?? '-' }}</p>
             </div>
@@ -32,6 +33,7 @@
             <table class="table table-bordered align-middle mb-3">
                 <thead class="table-light">
                     <tr>
+                        <th width="50">Id Produk</th>
                         <th>Produk</th>
                         <th>Harga Satuan</th>
                         <th>Jumlah</th>
@@ -41,6 +43,7 @@
                 <tbody>
                     @foreach($penjualan->detailPenjualan as $detail)
                     <tr>
+                        <td>{{$detail->produk_id}}</td>
                         <td>{{ $detail->produk->nama_produk ?? '-' }}</td>
                         <td>Rp{{ number_format($detail->harga_satuan, 0, ',', '.') }}</td>
                         <td>{{ $detail->jumlah }}</td>
